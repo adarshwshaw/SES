@@ -1,0 +1,6 @@
+.vs
+.vscode
+*.o
+*.ilk
+*.pdb
+*.exe
