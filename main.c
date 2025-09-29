@@ -2,6 +2,7 @@
 #include <stdio.h>
 #include <string.h>
 
+
 int main(void) {
   char *plaintext = "Adarsh";
   char cipher_text[16] = {0};
